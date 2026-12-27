@@ -145,7 +145,7 @@ The repository contains **159 structured data files** in `raw_acts/` plus the ma
 
 ---
 
-## 📚 Complete Catalogue of Covered Acts (102 Core Statutes in 13 Domains (+ 48 Central Acts, 2020–2026 Below))
+## 📚 Complete Catalogue of Covered Acts (102 Core Statutes in 13 Domains + 48 Central Acts, 2020–2026 Below)
 
 | Domain | Act Code | Official Statute Name | Enacted | Total Sections |
 |---|---|---|:---:|:---:|
