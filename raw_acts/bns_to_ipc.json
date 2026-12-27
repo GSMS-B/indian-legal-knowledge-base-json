@@ -117,7 +117,7 @@
     "id": "BNS-2",
     "lookup_key": "2",
     "status": "Change",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2 'Definitions' corresponds to Indian Penal Code, 1860 Chapter II (Sections 8–52A) 'General Explanations' with amendments (Change).",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2 'Definitions' corresponds to Indian Penal Code, 1860 Chapter II (Sections 8-52A) 'General Explanations' with amendments (Change).",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
@@ -125,13 +125,19 @@
       "title": "Definitions",
       "chapter": "CHAPTER I PRELIMINARY"
     },
-    "target": null
+    "target": {
+      "act": "Indian Penal Code, 1860",
+      "section": "8-52A",
+      "sub_section": null,
+      "title": "General Explanations",
+      "chapter": "CHAPTER II GENERAL EXPLANATIONS"
+    }
   },
   {
     "id": "BNS-2(1)",
     "lookup_key": "2(1)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(1) 'act' corresponds to Indian Penal Code, 1860 Section 33 'Act\". \"Omission' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(1) 'act' corresponds to Indian Penal Code, 1860 Section 33 '\"Act\", \"Omission\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
@@ -143,7 +149,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "33",
       "sub_section": null,
-      "title": "Act\". \"Omission",
+      "title": "\"Act\", \"Omission\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -405,19 +411,19 @@
     "id": "BNS-2(15)",
     "lookup_key": "2(15)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(15) 'illegal'and \"legally bound to do' corresponds to Indian Penal Code, 1860 Section 43 'Illegal\". \"Legally bound to do' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(15) '\"illegal\" and \"legally bound to do\"' corresponds to Indian Penal Code, 1860 Section 43 '\"Illegal\", \"Legally bound to do\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(15)",
-      "title": "illegal'and \"legally bound to do",
+      "title": "\"illegal\" and \"legally bound to do\"",
       "chapter": "CHAPTER I PRELIMINARY"
     },
     "target": {
       "act": "Indian Penal Code, 1860",
       "section": "43",
       "sub_section": null,
-      "title": "Illegal\". \"Legally bound to do",
+      "title": "\"Illegal\", \"Legally bound to do\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -485,7 +491,7 @@
     "id": "BNS-2(19)",
     "lookup_key": "2(19)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(19) 'man' corresponds to Indian Penal Code, 1860 Section 10 'Man\". \"Woman' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(19) 'man' corresponds to Indian Penal Code, 1860 Section 10 '\"Man\", \"Woman\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
@@ -497,7 +503,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "10",
       "sub_section": null,
-      "title": "Man\". \"Woman",
+      "title": "\"Man\", \"Woman\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -505,19 +511,19 @@
     "id": "BNS-2(20)",
     "lookup_key": "2(20)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(20) 'month' and 'year' corresponds to Indian Penal Code, 1860 Section 49 'Year\". \"Month' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(20) '\"month\" and \"year\"' corresponds to Indian Penal Code, 1860 Section 49 '\"Year\", \"Month\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(20)",
-      "title": "month' and 'year",
+      "title": "\"month\" and \"year\"",
       "chapter": "CHAPTER I PRELIMINARY"
     },
     "target": {
       "act": "Indian Penal Code, 1860",
       "section": "49",
       "sub_section": null,
-      "title": "Year\". \"Month",
+      "title": "\"Year\", \"Month\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -605,7 +611,7 @@
     "id": "BNS-2(25)",
     "lookup_key": "2(25)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(25) 'omission' corresponds to Indian Penal Code, 1860 Section 33 'Act\". \"Omission' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(25) 'omission' corresponds to Indian Penal Code, 1860 Section 33 '\"Act\", \"Omission\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
@@ -617,7 +623,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "33",
       "sub_section": null,
-      "title": "Act\". \"Omission",
+      "title": "\"Act\", \"Omission\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -805,7 +811,7 @@
     "id": "BNS-2(35)",
     "lookup_key": "2(35)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(35) 'woman' corresponds to Indian Penal Code, 1860 Section 10 'Man\". \"Woman' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(35) 'woman' corresponds to Indian Penal Code, 1860 Section 10 '\"Man\", \"Woman\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
@@ -817,7 +823,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "10",
       "sub_section": null,
-      "title": "Man\". \"Woman",
+      "title": "\"Man\", \"Woman\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -865,19 +871,19 @@
     "id": "BNS-2(38)",
     "lookup_key": "2(38)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(38) 'gaining wrongfully' and 'losing wrongfully' corresponds to Indian Penal Code, 1860 Section 23 'gaining wrongfully' and 'losing wrongfully' under CHAPTER II GENERAL EXPLANATIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 2(38) '\"gaining wrongfully\" and \"losing wrongfully\"' corresponds to Indian Penal Code, 1860 Section 23 '\"gaining wrongfully\" and \"losing wrongfully\"' under CHAPTER II GENERAL EXPLANATIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(38)",
-      "title": "gaining wrongfully' and 'losing wrongfully",
+      "title": "\"gaining wrongfully\" and \"losing wrongfully\"",
       "chapter": "CHAPTER I PRELIMINARY"
     },
     "target": {
       "act": "Indian Penal Code, 1860",
       "section": "23",
       "sub_section": null,
-      "title": "gaining wrongfully' and 'losing wrongfully",
+      "title": "\"gaining wrongfully\" and \"losing wrongfully\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     }
   },
@@ -2906,8 +2912,8 @@
   {
     "id": "BNS-85",
     "lookup_key": "85",
-    "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 85 'Husband or relative of husband of a woman subjecting her to cruelty' corresponds to Indian Penal Code, 1860 Section 498A 'Husband or relative of husband of a woman subjecting her to cruelty' under CHAPTER XXA OF CRUELTY BY HUSBAND OR RELATIVES OF HUSBAND.",
+    "status": "Change",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 85 'Husband or relative of husband of a woman subjecting her to cruelty' corresponds to Indian Penal Code, 1860 Section 498A 'Husband or relative of husband of a woman subjecting her to cruelty' under CHAPTER XXA OF CRUELTY BY HUSBAND OR RELATIVES OF HUSBAND with amendments (Change).",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "85",
@@ -5133,7 +5139,7 @@
     "id": "BNS-169",
     "lookup_key": "169",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 169 'Candidate, electoral right defined' corresponds to Indian Penal Code, 1860 Section 171A 'Candidate\", \"Electoral right\" defined' under CHAPTER IXA OF OFFENCES RELATING TO ELECTIONS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 169 'Candidate, electoral right defined' corresponds to Indian Penal Code, 1860 Section 171A '\"Candidate\", \"Electoral right\" defined' under CHAPTER IXA OF OFFENCES RELATING TO ELECTIONS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "169",
@@ -5145,7 +5151,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "171A",
       "sub_section": null,
-      "title": "Candidate\", \"Electoral right\" defined",
+      "title": "\"Candidate\", \"Electoral right\" defined",
       "chapter": "CHAPTER IXA OF OFFENCES RELATING TO ELECTIONS"
     }
   },
@@ -5353,7 +5359,7 @@
     "id": "BNS-178(2)",
     "lookup_key": "178(2)",
     "status": "Retained",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 178(2) 'Counterfeiting coin, Government stamps, currency-notes or bank-notes' corresponds to Indian Penal Code, 1860 Section 230 'Coin\" defined' under CHAPTER XII OF OFFENCES RELATING TO COIN AND GOVERNMENT STAMPS.",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 178(2) 'Counterfeiting coin, Government stamps, currency-notes or bank-notes' corresponds to Indian Penal Code, 1860 Section 230 '\"Coin\" defined' under CHAPTER XII OF OFFENCES RELATING TO COIN AND GOVERNMENT STAMPS.",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "178",
@@ -5365,7 +5371,7 @@
       "act": "Indian Penal Code, 1860",
       "section": "230",
       "sub_section": null,
-      "title": "Coin\" defined",
+      "title": "\"Coin\" defined",
       "chapter": "CHAPTER XII OF OFFENCES RELATING TO COIN AND GOVERNMENT STAMPS"
     }
   },
@@ -6293,12 +6299,12 @@
     "id": "BNS-209",
     "lookup_key": "209",
     "status": "Change",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 209 'Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita , 2023' corresponds to Indian Penal Code, 1860 Section 174A 'Non-appearance in response to a proclamation under section 82 of Act 2 of 1974' under CHAPTER X OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS with amendments (Change).",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 209 'Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023' corresponds to Indian Penal Code, 1860 Section 174A 'Non-appearance in response to a proclamation under section 82 of Act 2 of 1974' under CHAPTER X OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS with amendments (Change).",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "209",
       "sub_section": null,
-      "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita , 2023",
+      "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023",
       "chapter": "CHAPTER XIII OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS"
     },
     "target": {
@@ -8521,19 +8527,19 @@
     "id": "BNS-310",
     "lookup_key": "310",
     "status": "Change",
-    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 310 'Robbery' corresponds to Indian Penal Code, 1860 Section 392 'Punishment for robbery' under CHAPTER XVII OF OFFENCES AGAINST PROPERTY with amendments (Change).",
+    "mapping_statement": "Bharatiya Nyaya Sanhita, 2023 Section 310 'Dacoity' corresponds to Indian Penal Code, 1860 Section 391 'Dacoity' under CHAPTER XVII OF OFFENCES AGAINST PROPERTY with amendments (Change).",
     "source": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "310",
       "sub_section": null,
-      "title": "Robbery",
+      "title": "Dacoity",
       "chapter": "CHAPTER XVII OF OFFENCES AGAINST PROPERTY"
     },
     "target": {
       "act": "Indian Penal Code, 1860",
-      "section": "392",
+      "section": "391",
       "sub_section": null,
-      "title": "Punishment for robbery",
+      "title": "Dacoity",
       "chapter": "CHAPTER XVII OF OFFENCES AGAINST PROPERTY"
     }
   },

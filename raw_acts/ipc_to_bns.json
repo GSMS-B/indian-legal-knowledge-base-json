@@ -183,18 +183,18 @@
     "id": "IPC-10",
     "lookup_key": "10",
     "status": "Change",
-    "mapping_statement": "Indian Penal Code, 1860 Section 10 'Gender defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(19) 'Definitions' under CHAPTER I PRELIMINARY with amendments (Change).",
+    "mapping_statement": "Indian Penal Code, 1860 Section 10 '\"Man\", \"Woman\" defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(19), 2(35) 'Definitions' under CHAPTER I PRELIMINARY with amendments (Change).",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "10",
       "sub_section": null,
-      "title": "Gender defined",
+      "title": "\"Man\", \"Woman\" defined",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     },
     "target": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
-      "sub_section": "2(19)",
+      "sub_section": "2(19), 2(35)",
       "title": "Definitions",
       "chapter": "CHAPTER I PRELIMINARY"
     }
@@ -411,7 +411,7 @@
     "id": "IPC-23",
     "lookup_key": "23",
     "status": "Change",
-    "mapping_statement": "Indian Penal Code, 1860 Section 23 'Wrongful gain and wrongful loss defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(35), 2(36) 'Definitions' under CHAPTER I PRELIMINARY with amendments (Change).",
+    "mapping_statement": "Indian Penal Code, 1860 Section 23 'Wrongful gain and wrongful loss defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(36), 2(37), 2(38) 'Definitions' under CHAPTER I PRELIMINARY with amendments (Change).",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "23",
@@ -422,7 +422,7 @@
     "target": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
-      "sub_section": "2(35), 2(36)",
+      "sub_section": "2(36), 2(37), 2(38)",
       "title": "Definitions",
       "chapter": "CHAPTER I PRELIMINARY"
     }
@@ -431,7 +431,7 @@
     "id": "IPC-23(Gaining-wrongfully)",
     "lookup_key": "23(Gaining-wrongfully)",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 23(Gaining-wrongfully) 'Gaining wrongfully and losing wrongfully defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(38) 'gaining wrongfully' and 'losing wrongfully' under CHAPTER I PRELIMINARY.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 23(Gaining-wrongfully) 'Gaining wrongfully and losing wrongfully defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(38) '\"gaining wrongfully\" and \"losing wrongfully\"' under CHAPTER I PRELIMINARY.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "23",
@@ -443,7 +443,7 @@
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(38)",
-      "title": "gaining wrongfully' and 'losing wrongfully",
+      "title": "\"gaining wrongfully\" and \"losing wrongfully\"",
       "chapter": "CHAPTER I PRELIMINARY"
     }
   },
@@ -925,19 +925,19 @@
     "id": "IPC-43",
     "lookup_key": "43",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 43 'Illegal\". \"Legally bound to do' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(15) 'illegal'and \"legally bound to do' under CHAPTER I PRELIMINARY.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 43 '\"Illegal\", \"Legally bound to do\"' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(15) '\"illegal\" and \"legally bound to do\"' under CHAPTER I PRELIMINARY.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "43",
       "sub_section": null,
-      "title": "Illegal\". \"Legally bound to do",
+      "title": "\"Illegal\", \"Legally bound to do\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     },
     "target": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(15)",
-      "title": "illegal'and \"legally bound to do",
+      "title": "\"illegal\" and \"legally bound to do\"",
       "chapter": "CHAPTER I PRELIMINARY"
     }
   },
@@ -1045,19 +1045,19 @@
     "id": "IPC-49",
     "lookup_key": "49",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 49 'Year\". \"Month' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(20) 'month' and 'year' under CHAPTER I PRELIMINARY.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 49 '\"Year\", \"Month\"' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 2(20) '\"month\" and \"year\"' under CHAPTER I PRELIMINARY.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "49",
       "sub_section": null,
-      "title": "Year\". \"Month",
+      "title": "\"Year\", \"Month\"",
       "chapter": "CHAPTER II GENERAL EXPLANATIONS"
     },
     "target": {
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "2",
       "sub_section": "2(20)",
-      "title": "month' and 'year",
+      "title": "\"month\" and \"year\"",
       "chapter": "CHAPTER I PRELIMINARY"
     }
   },
@@ -1213,12 +1213,12 @@
     "id": "IPC-55A",
     "lookup_key": "55A",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 55A 'Definition of 'appropriate Government' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 5(Explanation) 'Commutation of sentence' under CHAPTER II OF PUNISHMENTS.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 55A 'Definition of 'appropriate Government'' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 5(Explanation) 'Commutation of sentence' under CHAPTER II OF PUNISHMENTS.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "55A",
       "sub_section": null,
-      "title": "Definition of 'appropriate Government",
+      "title": "Definition of 'appropriate Government'",
       "chapter": "CHAPTER III OF PUNISHMENTS"
     },
     "target": {
@@ -3601,12 +3601,12 @@
     "id": "IPC-171A",
     "lookup_key": "171A",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 171A 'Candidate\", \"Electoral right\" defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 169 'Candidate, electoral right defined' under CHAPTER IX OF OFFENCES RELATING TO ELECTIONS.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 171A '\"Candidate\", \"Electoral right\" defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 169 'Candidate, electoral right defined' under CHAPTER IX OF OFFENCES RELATING TO ELECTIONS.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "171A",
       "sub_section": null,
-      "title": "Candidate\", \"Electoral right\" defined",
+      "title": "\"Candidate\", \"Electoral right\" defined",
       "chapter": "CHAPTER IXA OF OFFENCES RELATING TO ELECTIONS"
     },
     "target": {
@@ -3821,7 +3821,7 @@
     "id": "IPC-174A",
     "lookup_key": "174A",
     "status": "Change",
-    "mapping_statement": "Indian Penal Code, 1860 Section 174A 'Non-appearance in response to a proclamation under section 82 of Act 2 of 1974' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 209 'Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita , 2023' under CHAPTER XIII OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS with amendments (Change).",
+    "mapping_statement": "Indian Penal Code, 1860 Section 174A 'Non-appearance in response to a proclamation under section 82 of Act 2 of 1974' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 209 'Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023' under CHAPTER XIII OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS with amendments (Change).",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "174A",
@@ -3833,7 +3833,7 @@
       "act": "Bharatiya Nyaya Sanhita, 2023",
       "section": "209",
       "sub_section": null,
-      "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita , 2023",
+      "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023",
       "chapter": "CHAPTER XIII OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS"
     }
   },
@@ -5061,12 +5061,12 @@
     "id": "IPC-230",
     "lookup_key": "230",
     "status": "Retained",
-    "mapping_statement": "Indian Penal Code, 1860 Section 230 'Coin\" defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 178(2) 'Counterfeiting coin, Government stamps, currency-notes or bank-notes' under CHAPTER X OF OFFENCES RELATING TO COIN, CURRENCY-NOTES, BANK-NOTES, AND GOVERNMENT STAMPS.",
+    "mapping_statement": "Indian Penal Code, 1860 Section 230 '\"Coin\" defined' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 178(2) 'Counterfeiting coin, Government stamps, currency-notes or bank-notes' under CHAPTER X OF OFFENCES RELATING TO COIN, CURRENCY-NOTES, BANK-NOTES, AND GOVERNMENT STAMPS.",
     "source": {
       "act": "Indian Penal Code, 1860",
       "section": "230",
       "sub_section": null,
-      "title": "Coin\" defined",
+      "title": "\"Coin\" defined",
       "chapter": "CHAPTER XII OF OFFENCES RELATING TO COIN AND GOVERNMENT STAMPS"
     },
     "target": {
