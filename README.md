@@ -64,7 +64,7 @@ task_categories:
 
 <br>
 
-<img src="assets/poster.png" alt="Indian Legal Knowledge Base Poster" width="100%" />
+<img src="assets/json_knowledge_base_poster.png" alt="Indian Legal Knowledge Base Poster" width="100%" />
 
 </div>
 
@@ -140,7 +140,7 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 │   ├── constitution_of_india_schedules.jsonl  # 12 Schedules (First to Twelfth)
 │   └── constitution_of_india_appendices.jsonl # 3 Appendices (I, II, III)
 └── assets/
-    └── poster.png                             # Repository visual graphic
+    └── json_knowledge_base_poster.png         # Repository visual graphic
 ```
 
 ---
