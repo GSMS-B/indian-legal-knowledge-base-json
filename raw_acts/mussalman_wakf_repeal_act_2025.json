@@ -1,0 +1,27 @@
+{
+  "act_code": "WAKF_REPEAL_2025",
+  "act_name": "Mussalman Wakf (Repeal) Act",
+  "year": 2025,
+  "status": "current",
+  "total_sections": 2,
+  "blueprint_sections": 2,
+  "completeness": "100.0%",
+  "sections": [
+    {
+      "act_code": "WAKF_REPEAL_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "1",
+      "section_title": "Short title and commencement",
+      "text": "1. Short title and commencement.—(1) This Act may be called the Mussalman Wakf (Repeal)\nAct, 2025.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the\nOfficial Gazette, appoint."
+    },
+    {
+      "act_code": "WAKF_REPEAL_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "2",
+      "section_title": "Repeal of Act 42 of 1923",
+      "text": "2. Repeal of Act 42 of 1923.—(1) The Mussalman Wakf Act, 1923 is hereby repealed.\n(2) The repeal by this Act shall not affect the previous operation of the Act so repealed or anything\nduly done or suffered thereunder, or any obligation or liability accrued or incurred under the Act so\nrepealed, or any legal proceeding or remedy in respect of any such obligation or liability, as aforesaid,\nand any such legal proceeding or remedy may be continued or enforced as if this Act had not been\npassed."
+    }
+  ]
+}

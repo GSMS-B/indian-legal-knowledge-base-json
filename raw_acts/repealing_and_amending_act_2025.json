@@ -1,0 +1,43 @@
+{
+  "act_code": "RAA_2025",
+  "act_name": "Repealing and Amending Act",
+  "year": 2025,
+  "status": "current",
+  "total_sections": 4,
+  "blueprint_sections": 4,
+  "completeness": "100.0%",
+  "sections": [
+    {
+      "act_code": "RAA_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "1",
+      "section_title": "Short title",
+      "text": "1. Short title.—This Act may be called the Repealing and Amending Act, 2025."
+    },
+    {
+      "act_code": "RAA_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "2",
+      "section_title": "Repeal of certain enactments",
+      "text": "2. Repeal of certain enactments.—The enactments specified in the First Schedule are hereby\nrepealed."
+    },
+    {
+      "act_code": "RAA_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "3",
+      "section_title": "Amendment of certain enactments",
+      "text": "3. Amendment of certain enactments.—The enactments specified in the Second Schedule are\nhereby amended to the extent and in the manner mentioned in the fourth column thereof."
+    },
+    {
+      "act_code": "RAA_2025",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "4",
+      "section_title": "Savings",
+      "text": "4. Savings.—The repeal by this Act of any enactment shall not affect any other enactment in which\nthe repealed enactment has been applied, incorporated or referred to;\nand this Act shall not affect the validity, invalidity, effect or consequences of anything already done\nor suffered, or any right, title, obligation or liability already acquired, accrued or incurred, or any remedy\nor proceeding in respect thereof, or any release or discharge of or from any debt, penalty, obligation,\nliability, claim or demand, or any indemnity already granted, or the proof of any past act or thing;\nnor shall this Act affect any principle or rule of law, or established jurisdiction, form or course of\npleading, practice or procedure, or existing usage, custom, privilege, restriction, exemption, office or\nappointment, notwithstanding that the same respectively may have been in any manner affirmed or\nrecognised or derived by, in or from any enactment hereby repealed;\nnor shall the repeal by this Act of any enactment revive or restore any jurisdiction, office, custom,\nliability, right, title, privilege, restriction, exemption, usage, practice, procedure or other thing not now\nexisting or in force."
+    }
+  ]
+}

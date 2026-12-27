@@ -1,0 +1,35 @@
+{
+  "act_code": "FARM_REPEAL_2021",
+  "act_name": "Farm Laws Repeal Act",
+  "year": 2021,
+  "status": "current",
+  "total_sections": 3,
+  "blueprint_sections": 3,
+  "completeness": "100.0%",
+  "sections": [
+    {
+      "act_code": "FARM_REPEAL_2021",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "1",
+      "section_title": "Short title",
+      "text": "1. Short title.— This Act may be called the Farm Laws Repeal Act, 2021."
+    },
+    {
+      "act_code": "FARM_REPEAL_2021",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "2",
+      "section_title": "Repeal of Acts 20 of 2020, 21 of 2020 and 22 of 2020",
+      "text": "2. Repeal of Acts 20 of 2020, 21 of 2020 and 22 of 2020.— The Farmers (Empowerment and\nProtection) Agreement on Price Assurance and Farm Services Act, 2020, the Farmers' Produce Trade and\nCommerce (Promotion and Facilitation) Act, 2020 and the Essential Commodities (Amendment) Act, 2020\nare hereby repealed."
+    },
+    {
+      "act_code": "FARM_REPEAL_2021",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "3",
+      "section_title": "Amendment of Act 10 of 1955",
+      "text": "3. Amendment of Act 10 of 1955. —In section 3 of the Essential Commodities Act, 1955,\nsub-section (1A) shall be omitted."
+    }
+  ]
+}

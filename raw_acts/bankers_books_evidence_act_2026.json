@@ -1,0 +1,139 @@
+{
+  "act_code": "BBEA_2026",
+  "act_name": "Bankers' Books Evidence Act",
+  "year": 2026,
+  "status": "current",
+  "total_sections": 16,
+  "blueprint_sections": 16,
+  "completeness": "100.0%",
+  "sections": [
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "1",
+      "section_title": "Short title and commencement",
+      "text": "1. Short title and commencement.—(1) This Act may be called the Bankers’ Books Evidence\nAct, 2026.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the\nOfficial Gazette, appoint."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "2",
+      "section_title": "Definitions",
+      "text": "2. Definitions.—(1) In this Act, unless the context otherwise requires,––\n(a) “bank” and “banker” mean—\n(i) any company or corporation carrying on the business of banking;\n(ii) any entity or class of entities operating in financial sector, to whose books the provisions\nof this Act shall have been extended as hereinafter provided;\n(iii) any post office savings bank or money order office;\n(b) “bankers’ books” include ledgers, day-books, cash-books, account books and all other records\nused in the ordinary course of business of the bank, whether kept in written or physical form or\nstored in any form of data storage mechanisms such as electronic or digital form, or otherwise, either\nonsite or at any offsite or virtual or cloud location, including a back-up or disaster recovery site, or\nboth;\n(c) “certified copy”, in relation to any entry or information contained in the bankers’ book, shall\nmean the following, namely:—\n(i) where the bankers’ book is maintained in written or physical form, a copy of any entry or\ninformation in such books together with a certificate referred to in sub-section (1) of section 3; and\n(ii) where the bankers’ book is maintained in any other mode of data storage mechanisms,\nsuch as, electronic or digital form or otherwise, a copy of any entry or information in such\nbankers’ book, which is printed on paper, stored, recorded or copied in optical or magnetic media\nor semi-conductor memory, or otherwise stored, recorded or copied in any electronic or digital\nform, together with the certificate in accordance with the provisions of sub-section (2) of\nsection 3;\n(d) “company” means any company as defined in clause (20) of section 2 of the Companies Act,\n2013 (18 of 2013) and includes a foreign company within the meaning of clause (42) of the said\nsection;\n(e) “corporation” means any body corporate established by or under any law for the time being\nin force in India and includes the Reserve Bank of India, the State Bank of India or any corresponding\nnew bank constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act,\n1970 (5 of 1970) and the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980\n(40 of 1980);\n(f) “legal proceeding” means—\n(i) any proceeding or inquiry in which evidence is or may be taken;\n(ii) an arbitration; and\n(iii) any investigation or inquiry under the Bharatiya Nagarik Suraksha Sanhita, 2023\n(46 of 2023), or under any other law for the time being in force for the collection of evidence,\nconducted by a police officer, or by any other person (not being a Magistrate) authorised in this\nbehalf by a Magistrate or by any law for the time being in force;\n(g) “notification” means a notification published in the Gazette of India and the expression\n“notify” with its grammatical variation and cognate expressions shall be construed accordingly; and\n(h) “trial” means any hearing before the Court at which evidence is taken.\n(2) Words and expressions used herein and not defined but defined in the Arbitration and\nConciliation Act, 1996 (26 of 1996), the Information Technology Act, 2000 (21 of 2000), the Bharatiya\nNagarik Suraksha Sanhita, 2023 (46 of 2023) and the Bharatiya Sakshya Adhiniyam, 2023 (47 of 2023),\nshall have the same meanings as assigned to them in the said Acts."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "3",
+      "section_title": "Conditions for a certified copy",
+      "text": "3. Conditions for a certified copy.—(1) Every copy of any entry or information of the bankers’\nbooks, maintained in written or physical form, as referred to in sub-clause (i) of clause (c) of\nsub-section (1) of section 2, shall be accompanied by a certificate stating the following, namely:—\n(a) that the said copy is a true and correct copy of such entry or information;\n(b) that such entry or information is contained in one of the ordinary books of the bank and was\nmade in the usual and ordinary course of business of the bank;\n(c) that such books are still in the custody of the bank, but where the book from which such copy\nwas prepared was destroyed, it was destroyed in the usual course of business of the bank after the\ndate on which the copy had been so prepared;\n(d) that such copy itself ensures its accuracy, if that copy was obtained by mechanical or other\nprocess; and\n(e) such other conditions as may be notified by the Central Government,\nin such form as specified in the First Schedule.\n(2) Every copy of any entry or information of the bankers’ books, maintained in any mode of data\nstorage mechanisms, such as, electronic or digital form or otherwise, as referred to in sub-clause (ii) of\nclause (c) of sub-section (1) of section 2, shall be accompanied by a certificate stating the following,\nnamely:––\n(a) the particulars of the computer system or device involved in the production of the said copy\nfrom bankers’ books as may be appropriate for the purpose of showing that the said copy was\nproduced by a computer system or device referred to in clauses (a) to (e) of sub-section (2) of\nsection 7; and\n(b) specifying any of the matters to which the conditions mentioned in section 7 relate,\nin such form as specified in the Second Schedule.\n(3) Every certificate referred to in sub-sections (1) and (2) shall bear the date of its issue, be signed\nor authenticated, either manually or by means of digital or electronic signature in accordance with the\nprovisions of the Information Technology Act, 2000 (21 of 2000), by the branch head or the office head\nor any other officer of the bank duly authorised by the bank in this behalf, and shall state therein the\nfull name and official designation of the officer so signing or authenticating:\nProvided that for the purposes of this section it shall be sufficient for a matter to be stated to the best\nof the knowledge and belief of the person stating it in the certificates specified in the respective\nSchedule."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "4",
+      "section_title": "Power to extend provisions of Act",
+      "text": "4. Power to extend provisions of Act.—The Central Government may, if it considers necessary or\nexpedient so to do, from time to time, by notification, extend the application of the provisions of this\nAct to the books of any entity or class of entities operating in the financial sector, subject to such\nconditions, exceptions or modifications as may be specified in the notification, and the Central\nGovernment may, in like manner, rescind, vary or modify any such notification."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "5",
+      "section_title": "Mode of proof of entries in bankers’ books",
+      "text": "5. Mode of proof of entries in bankers’ books.—Subject to the provisions of this Act, a certified\ncopy of any entry in a banker’s book shall in all legal proceedings be received as prima facie evidence\nof the existence of such entry and shall be admitted as evidence of the matters, transactions and accounts\ntherein recorded in every case where, and to the same extent as, the original entry itself is now\nadmissible by law, but not further or otherwise."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "6",
+      "section_title": "Admissibility of electronic or digital records",
+      "text": "6. Admissibility of electronic or digital records.—Notwithstanding anything contained in any\nother law for the time being in force, the admissibility of an electronic or digital record of a banker’s\nbook in evidence, shall not be denied on the ground that it is an electronic or digital record and such\nrecord shall, subject to the conditions specified in section 7, be admissible, valid and legally enforceable,\nas other evidence."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "7",
+      "section_title": "Conditions for admissibility of records maintained in electronic or digital form",
+      "text": "7. Conditions for admissibility of records maintained in electronic or digital form.—(1) The\nconditions to be satisfied, in relation to the information or record of banker’s book maintained in\nelectronic or digital form, for its admissibility, validity and enforceability as evidence, shall be\nfollowing, namely:—\n(a) the copy of the record was produced by a computer system or communication device during\nthe period over which such computer system or communication device was used regularly to create,\nstore, or process information for the purposes of any activity regularly carried on over that period\nby the person having lawful control over the use of the computer system or communication device;\n(b) during the said period, information of the kind contained in such copy of the record or, of the\nkind from which the information so contained is derived, was regularly fed into the computer system\nor communication device in the ordinary course of the said activities;\n(c) throughout the material part of the said period, the computer system or communication device\nwas operating properly, or, if not, then in respect of any period in which it was not operating properly\nor was out of operation during that part of the period, was not such as to affect the said record or the\naccuracy of its contents;\n(d) the information contained in such copy of the record reproduces, or was derived from, such\ninformation fed into the computer system or communication device in the ordinary course of the\nsaid activities;\n(e) the said copy is a true copy of such entry or information and was prepared from all the relevant\nrecords, and it correctly represents, or is appropriately derived from, such records;\n(f) the data entry or any other operation had been performed only by authorised persons after\ntaking adequate safeguards and no unauthorised alteration or change of the data is observed or\ndetected during the relevant time;\n(g) adequate safeguards were taken to transfer the data relating to such entry or the information\naccurately from the computer system or communication device to an identifiable removable media,\nincluding but not limited to optical or magnetic media, semiconductor memory, discs or otherwise,\nin any electronic or digital form, and all steps for safe storage and custody of such removable device\nwere taken;\n(h) no tampering with the system or other event which may be essential for establishing the\nintegrity and accuracy of the system is observed or detected;\n(i) the network, devices and the data contained therein were secure and equipped to meet the\nchallenge of cyber risks or threats; and\n(j) such other conditions as may be notified by the Central Government.\n(2) Where over any period, the function of creating, storing or processing entry or information for\nthe purposes of any activity regularly carried on over that period as mentioned in clause (a) of\nsub-section (1) was regularly performed by means of one or more computer systems or communication\ndevices, whether––\n(a) in standalone mode; or\n(b) on a computer system; or\n(c) on a computer network; or\n(d) on a computer resource enabling information creation or providing information processing\nand storage; or\n(e) through an intermediary,\nall such computer system or communication device used for that purpose during that period shall be\ntreated for the purposes of this section as constituting a single computer system or communication\ndevice and the references in this Act to a computer system or communication device shall be construed\naccordingly."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "8",
+      "section_title": "Case in which officer of bank not compellable to produce books",
+      "text": "8. Case in which officer of bank not compellable to produce books.—(1) No officer of a bank\nshall, in any legal proceeding to which the bank is not a party, be compelled to produce any banker’s\nbook, the contents of which may be proved under this Act, or to appear as a witness to prove the matters,\ntransactions and accounts recorded therein, unless by order of the Court made for special cause, to be\nrecorded in writing.\n(2) For the purposes of sub-section (1), the expression “special cause” means the following,\nnamely:––\n(a) where accuracy or genuineness of the entry or information in the bankers’ book is doubtful;\nor\n(b) where any event has occurred, which suggest that the regularity or ordinary nature of record\nkeeping in the bank is interrupted; or\n(c) where the bank does not comply with any order made under section 9."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "9",
+      "section_title": "Inspection of books by order of Court",
+      "text": "9. Inspection of books by order of Court.—(1) On an application by any party to a legal\nproceeding, the Court may order that such party be at liberty to inspect and take copies of any entries\nin a banker’s book for any of the purposes of such proceeding, or may order the bank to prepare and\nproduce, within such period as may be specified in such order, the certified copies of all such entries,\naccompanied by a further certificate that no other entries are to be found in the books of the bank\nrelevant to the matters in issue in such proceeding, and such further certificate shall be dated and signed\nor authenticated in the manner specified in sub-section (3) of section 3.\n(2) An order under this section or section 8 may be made either with or without summoning the bank\nand shall be served on the bank three clear days (exclusive of bank holidays) before the same is to be\ncomplied with, unless the Court otherwise directs.\n(3) The bank may, at any time before the expiry of the period provided for compliance of any order\nin sub-section (2), either offer to produce their books at the trial or give notice of their intention to show\ncause against such order and thereupon the same shall not be enforced without being heard before\nmaking any further order."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "10",
+      "section_title": "Costs",
+      "text": "10. Costs.—(1) The costs of any application to the Court under or for the purposes of this Act and\nthe costs of anything done or to be done under an order of the Court made under or for the purposes of\nthis Act shall be in the discretion of the Court, which may further order that such costs or any part\nthereof be paid by the party to the bank, or by the bank to any party where such party had incurred\nexpenditure in consequence of any fault or improper delay on the part of the bank.\n(2) Any order made under this section for the payment of costs to or by a bank, may be enforced as\nif the bank were a party to the proceeding.\n(3) Any order under this section awarding costs may, on an application to any Civil Court designated\nin the order, shall be executed by such Court as if the order were a decree for money passed by itself.\n(4) Nothing contained in sub-section (3) shall be construed to derogate from any power, which the\nCourt making the order may possess for the enforcement of its directions with respect to the payment\nof costs."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "11",
+      "section_title": "Order of Court to be construed as order made by specified officer",
+      "text": "11. Order of Court to be construed as order made by specified officer.—(1) Where the\nprovisions of section 8, 9 or 10 are applied for conduct of any investigation or inquiry referred to in\nsub-clause (iii) of clause (f) of sub-section (1) of section 2, the order of Court referred to in the said\nsections shall be construed as referring to an order made by an officer not below the rank of a\nSuperintendent of Police or such other officer as may be specified in this behalf by the appropriate\nGovernment.\n(2) In sub-section (1), the expression “appropriate Government” means the Government by which\nthe police officer or any other person conducting the investigation or inquiry is employed."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "12",
+      "section_title": "Power of Central Government to amend Schedules",
+      "text": "12. Power of Central Government to amend Schedules.—The Central Government may, by\nnotification, modify the certificates specified in the Schedules from time to time, as may be necessary,\nto give effect to the provisions of this Act."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "13",
+      "section_title": "Protection of action taken in good faith",
+      "text": "13. Protection of action taken in good faith.—No suit, prosecution or other legal proceeding shall\nlie against any person for anything which is in good faith done or intended to be done under this Act."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "14",
+      "section_title": "Power to remove difficulties",
+      "text": "14. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions of\nthis Act, the Central Government may, by order, published in the Official Gazette, make such provisions\nnot inconsistent with the provisions of this Act as may be necessary or expedient for removing the\ndifficulty:\nProvided that no such order shall be made under this section after the expiry of two years from the\ndate of commencement of this Act.\n(2) Every order made under this section shall be laid, as soon as may be after it is made, before each\nHouse of Parliament."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "15",
+      "section_title": "Laying before Parliament",
+      "text": "15. Laying before Parliament.—Every notification issued under this Act shall be laid, as soon as\nmay be after it is issued, before each House of Parliament."
+    },
+    {
+      "act_code": "BBEA_2026",
+      "chapter_number": null,
+      "chapter_title": null,
+      "section_number": "16",
+      "section_title": "Repeal and savings",
+      "text": "16. Repeal and savings.—(1) The Bankers’ Books Evidence Act, 1891 (18 of 1891) is hereby\nrepealed.\n(2) Notwithstanding the repeal of the enactment referred to in sub-section (1), such repeal shall not\naffect—\n(a) the previous operation of the enactment so repealed and orders or anything duly done or\nsuffered thereunder; or\n(b) any right, privilege, obligation or liability, acquired, accrued or incurred under the enactment\nso repealed; or\n(c) any investigation, inquiry, legal proceeding or remedy in respect of any such right, privilege,\nobligation, liability, penalty, forfeiture or punishment; or\n(d) the previous operation of any certificate in respect of any entry or information in a banker’s\nbook, or notification or order so issued, amended, repealed, superseded or rescinded or anything\nduly done or suffered under the enactment so repealed; or\n(e) any proceeding including that relating to an appeal, review or reference, instituted before, on,\nor after the date of commencement of this Act under the repealed enactment and such proceeding\nshall be continued under the said enactment as if this Act had not come into force and the said\nenactment had not been repealed; or\n(f) any reference to the repealed enactment in any other legislation, rule, order, or any other legal\ninstrument shall, in so far as it is not inconsistent with the provisions of this Act, be construed as a\nreference to this Act or its corresponding provisions; or\n(g) revive anything not in force or existing at the time of such repeal.\n(3) Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General\nClauses Act, 1897 (10 of 1897) shall apply with regard to the effect of repeal."
+    }
+  ]
+}

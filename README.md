@@ -43,15 +43,15 @@ task_categories:
 
 <div align="center">
 
-# ⚖️ Indian Legal Knowledge Base (v3.1.0)
-### Complete Structured JSON Corpus: 111 Files | 102 Primary Acts & Codes | 12,176 Sections
+# ⚖️ Indian Legal Knowledge Base (v3.2.0)
+### Complete Structured JSON Corpus: 159 Files | 150 Primary Acts & Codes | 14,083 Sections
 
 <p align="center">
-  <b>The definitive, authoritative, machine-readable statutory corpus of India — featuring the complete 2026 Constitution of India, modern 2023 Criminal Codes (BNS, BNSS, BSA), historical repealed codes (IPC, CrPC, IEA), unified labor codes, direct taxation (Income-tax Act, 2025), securities regulations (SEBI & SCRA), telecommunications, and 92 specialized statutes across 13 legal domains.</b>
+  <b>The definitive, authoritative, machine-readable statutory corpus of India — featuring the complete 2026 Constitution of India, modern 2023 Criminal Codes (BNS, BNSS, BSA), historical repealed codes (IPC, CrPC, IEA), unified labor codes, direct taxation (Income-tax Act, 2025), securities regulations (SEBI & SCRA), telecommunications, and 140 specialized enactments spanning 1860–2026.</b>
 </p>
 
 <!-- Shields / Badges -->
-[![Corpus Size](https://img.shields.io/badge/Corpus%20Size-111%20Files%20%7C%20102%20Acts%20%7C%2012%2C176%20Sections-blue.svg?style=for-the-badge&logo=balance-scale)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)
+[![Corpus Size](https://img.shields.io/badge/Corpus%20Size-159%20Files%20%7C%20150%20Acts%20%7C%2014%2C083%20Sections-blue.svg?style=for-the-badge&logo=balance-scale)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-amber.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 [![Official Source](https://img.shields.io/badge/Source-Gazette%20of%20India%20%7C%20India%20Code-emerald.svg?style=for-the-badge)](https://www.indiacode.nic.in/)
 [![Format](https://img.shields.io/badge/Format-JSON%20%2F%20JSONL-orange.svg?style=for-the-badge&logo=json)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)
@@ -88,7 +88,7 @@ The **Indian Legal Knowledge Base (JSON Corpus)** is an open-access, research-gr
 Unlike raw or unstructured web scrapes, every section in this dataset has been extracted and normalized into a consistent schema with:
 - **Exact chapter grouping, numerical ordering, and official headnotes.**
 - **Accurate legislative coverage** (including the modern criminal law reform effective July 1, 2024 and direct tax modernization under the Income-tax Act, 2025).
-- **Re-parsed legacy enactments (`IPC`, `CRPC`, `IEA`, `MVA`, `NIA`)** rebuilt from PDF sources and consolidated into `sections.json` (12,176 total sections).
+- **Re-parsed legacy enactments (`IPC`, `CRPC`, `IEA`, `MVA`, `NIA`)** rebuilt from PDF sources and consolidated into `sections.json` (14,083 total sections).
 - **2,629 audited, bidirectional concordance mappings** cross-referencing old and new criminal provisions (`IPC` ⇄ `BNS`, `CrPC` ⇄ `BNSS`, `IEA` ⇄ `BSA`).
 - **Complete constitutional framework** (2026 edition, incorporating the 106th Constitutional Amendment Act, 506 articles JSONL records, 12 Schedules, and 3 Appendices).
 
@@ -96,11 +96,11 @@ Unlike raw or unstructured web scrapes, every section in this dataset has been e
 
 ## 📚 What is Included?
 
-The repository contains **111 structured data files** in `raw_acts/` plus the master consolidated file `sections.json`:
+The repository contains **159 structured data files** in `raw_acts/` plus the master consolidated file `sections.json`:
 
-1. **Master Consolidated File (`sections.json`)**: `18.53 MiB` (`19.43 MB`) containing all **12,176 sections across all 102 statutes** with uniform keys:
+1. **Master Consolidated File (`sections.json`)**: `21.00 MiB` (`22.02 MB`) containing all **14,083 sections across all 150 statutes** with uniform keys:
    `act_code`, `chapter_number`, `chapter_title`, `section_number`, `section_title`, `text` (tracked via Git LFS).
-2. **101 Individual Statute Files**: Standalone JSON files for each statutory Act/Code with clean Roman chapters and sections (together with `constitution_of_india.json` below, totaling **102 primary enactments**).
+2. **149 Individual Statute Files**: Standalone JSON files for each statutory Act/Code with clean Roman chapters and sections (together with `constitution_of_india.json` below, totaling **150 primary enactments**).
 3. **6 Criminal Concordance Mapping Tables (2,629 total records, audited & corrected)**: Bi-directional section-to-section crosswalks with uniform keys (`id`, `lookup_key`, `status`, `mapping_statement`, `source`, `target`):
    - `bns_to_ipc.json` (544 records) & `ipc_to_bns.json` (569 records) — Bharatiya Nyaya Sanhita, 2023 $\leftrightarrow$ Indian Penal Code, 1860
    - `bnss_to_crpc.json` (583 records) & `crpc_to_bnss.json` (557 records) — Bharatiya Nagarik Suraksha Sanhita, 2023 $\leftrightarrow$ Code of Criminal Procedure, 1973
@@ -118,17 +118,17 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 ## 📁 Repository Structure
 
 ```text
-├── sections.json                              # Master consolidated file (18.53 MiB, Git LFS) — 12,176 sections across 102 Acts
+├── sections.json                              # Master consolidated file (21.00 MiB, Git LFS) — 14,083 sections across 150 Acts
 ├── LICENSE                                    # Creative Commons Attribution 4.0 International (CC BY 4.0)
 ├── .zenodo.json                               # Zenodo archival & DOI metadata
 ├── README.md                                  # Complete dataset documentation & catalogue
-├── raw_acts/                                  # 111 structured JSON/JSONL files
+├── raw_acts/                                  # 159 structured JSON/JSONL files
 │   ├── bharatiya_nyaya_sanhita_2023.json
 │   ├── bharatiya_nagarik_suraksha_sanhita_2023.json
 │   ├── bharatiya_sakshya_adhiniyam_2023.json
 │   ├── income_tax_act_2025.json
 │   ├── the_companies_act_2013.json
-│   ├── ... (101 individual Act/Code JSON files)
+│   ├── ... (149 individual Act/Code JSON files)
 │   ├── bns_to_ipc.json                        # BNS (2023) -> IPC (1860) (544 records)
 │   ├── ipc_to_bns.json                        # IPC (1860) -> BNS (2023) (569 records)
 │   ├── bnss_to_crpc.json                      # BNSS (2023) -> CrPC (1973) (583 records)
@@ -145,7 +145,7 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 
 ---
 
-## 📚 Complete Catalogue of Covered Acts (102 Statutes in 13 Domains)
+## 📚 Complete Catalogue of Covered Acts (102 Core Statutes in 13 Domains (+ 48 Central Acts, 2020–2026 Below))
 
 | Domain | Act Code | Official Statute Name | Enacted | Total Sections |
 |---|---|---|:---:|:---:|
@@ -254,7 +254,65 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 
 ---
 
-## 🏛️ Domain Breakdown Summary (102 Acts, 12,176 Sections)
+## 🆕 Newly Added Central Acts (2020–2026) — 48 Acts, 1,907 Sections (v3.2.0)
+
+All 48 enactments below were parsed cleanly from **official India Code** (`indiacode.nic.in`) PDFs (with diagonal watermarks, running headers/footers, and footnote blocks stripped) and achieve **100.0% blueprint completeness** against their `ARRANGEMENT OF SECTIONS`.
+
+| Year | Act Code | Official Statute Name | Total Sections |
+|:---:|---|---|---:|
+| 2026 | `BBEA_2026` | Bankers' Books Evidence Act | 16 |
+| 2026 | `CAPF_GA_2026` | Central Armed Police Forces (General Administration) Act | 8 |
+| 2026 | `DELIMITATION_2026` | Delimitation Act | 14 |
+| 2026 | `KERALA_NAME_2026` | Kerala (Alteration of Name) Act | 10 |
+| 2026 | `TRIB_REFORMS_2026` | Tribunals Reforms Act | 24 |
+| 2025 | `BILLS_LADING_2025` | Bills of Lading Act | 6 |
+| 2025 | `BOILERS_2025` | Boilers Act | 45 |
+| 2025 | `COGSA_2025` | Carriage of Goods by Sea Act | 12 |
+| 2025 | `COASTAL_SHIP_2025` | Coastal Shipping Act | 42 |
+| 2025 | `HSNSC_CESS_2025` | Health Security Se National Security Cess Act | 39 |
+| 2025 | `IMMIGRATION_2025` | Immigration and Foreigners Act | 36 |
+| 2025 | `PORTS_2025` | Indian Ports Act | 86 |
+| 2025 | `MSA_2025` | Merchant Shipping Act | 326 |
+| 2025 | `WAKF_REPEAL_2025` | Mussalman Wakf (Repeal) Act | 2 |
+| 2025 | `NSG_2025` | National Sports Governance Act | 38 |
+| 2025 | `ONLINE_GAMING_2025` | Promotion and Regulation of Online Gaming Act | 20 |
+| 2025 | `AIRCRAFT_OBJ_2025` | Protection of Interests in Aircraft Objects Act | 12 |
+| 2025 | `GOA_ST_2025` | Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Act | 8 |
+| 2025 | `RAA_2025` | Repealing and Amending Act | 4 |
+| 2025 | `TRIBHUVAN_UNI_2025` | Tribhuvan Sahkari University Act | 53 |
+| 2025 | `VBG_RAMG_2025` | Viksit Bharat—Guarantee for Rozgar And Ajeevika Mission (Gramin): VB—G RAM G Act | 37 |
+| 2024 | `BVA_2024` | Bharatiya Vayuyan Adhiniyam | 43 |
+| 2024 | `PUB_EXAM_2024` | Public Examinations (Prevention of Unfair Means) Act | 21 |
+| 2023 | `ANRF_2023` | Anusandhan National Research Foundation Act | 27 |
+| 2023 | `CEC_EC_2023` | Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act | 21 |
+| 2023 | `ISO_2023` | Inter-Services Organisations (Command, Control and Discipline) Act | 15 |
+| 2023 | `MEDIATION_2023` | Mediation Act | 65 |
+| 2023 | `NDC_2023` | National Dental Commission Act | 59 |
+| 2023 | `NNMC_2023` | National Nursing and Midwifery Commission Act | 57 |
+| 2023 | `POST_OFFICE_2023` | Post Office Act | 16 |
+| 2023 | `PRP_2023` | Press and Registration of Periodicals Act | 22 |
+| 2023 | `PCT_2023` | Provisional Collection of Taxes Act | 6 |
+| 2023 | `RAA_2023` | Repealing and Amending Act | 4 |
+| 2022 | `CRPI_2022` | Criminal Procedure (Identification) Act | 10 |
+| 2022 | `ANTARCTIC_2022` | Indian Antarctic Act | 58 |
+| 2022 | `MAP_2022` | Maritime Anti-Piracy Act | 15 |
+| 2022 | `NADA_2022` | National Anti-Doping Act | 35 |
+| 2021 | `ART_2021` | Assisted Reproductive Technology (Regulation) Act | 46 |
+| 2021 | `CAQM_2021` | Commission for Air Quality Management in National Capital Region and Adjoining Areas Act | 31 |
+| 2021 | `DAM_SAFETY_2021` | Dam Safety Act | 56 |
+| 2021 | `FARM_REPEAL_2021` | Farm Laws Repeal Act | 3 |
+| 2021 | `INLAND_VESSELS_2021` | Inland Vessels Act | 115 |
+| 2021 | `MPA_2021` | Major Port Authorities Act | 76 |
+| 2021 | `MAN_2021` | Marine Aids to Navigation Act | 54 |
+| 2021 | `NABFID_2021` | National Bank for Financing Infrastructure and Development Act | 48 |
+| 2021 | `NCAHP_2021` | National Commission for Allied and Healthcare Professions Act | 71 |
+| 2021 | `NIFTEM_2021` | National Institutes of Food Technology, Entrepreneurship and Management Act | 41 |
+| 2021 | `SURROGACY_2021` | Surrogacy (Regulation) Act | 54 |
+| **Total** | **48 Acts** | **Added in v3.2.0** | **1,907** |
+
+---
+
+## 🏛️ Domain Breakdown Summary (150 Acts, 14,083 Sections)
 
 | Category / Domain | Statutes Count | Total Sections |
 |---|:---:|:---:|
@@ -271,7 +329,9 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 | Public Health, Healthcare & Food Safety | 3 | 315 |
 | Social Protection, Education & Human Welfare | 6 | 352 |
 | Energy, Infrastructure & Public Utilities | 1 | 188 |
-| **Total** | **102** | **12,176** |
+| *Subtotal (Core 102 Acts)* | *102* | *12,176* |
+| Newly Added Central Acts (2020–2026) | 48 | 1,907 |
+| **Grand Total** | **150** | **14,083** |
 
 ---
 
@@ -280,7 +340,7 @@ The repository contains **111 structured data files** in `raw_acts/` plus the ma
 ```python
 import json
 
-# Load master consolidated corpus (12,176 sections)
+# Load master consolidated corpus (14,083 sections)
 with open("sections.json", "r", encoding="utf-8") as f:
     corpus = json.load(f)
 
