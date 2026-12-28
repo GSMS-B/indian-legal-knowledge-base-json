@@ -59,6 +59,7 @@ task_categories:
 
 [![Kaggle JSON](https://img.shields.io/badge/Kaggle-JSON%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json)
 [![Kaggle PDF](https://img.shields.io/badge/Kaggle-PDF%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf)
+[![Internet Archive](https://img.shields.io/badge/Internet%20Archive-JSON%20Corpus-262626.svg?style=for-the-badge&logo=internetarchive&logoColor=white)](https://archive.org/details/indian-legal-knowledge-base-json)
 [![Zenodo Concept DOI](https://img.shields.io/badge/DOI%20%28Latest%29-10.5281%2Fzenodo.25677267-blue.svg?style=for-the-badge&logo=zenodo)](https://doi.org/10.5281/zenodo.25677267)
 [![Zenodo v3.2.0 DOI](https://img.shields.io/badge/DOI%20%28v3.2.0%29-10.5281%2Fzenodo.25705182-0A66C2.svg?style=for-the-badge&logo=zenodo)](https://doi.org/10.5281/zenodo.25705182)
 [![Zenodo v3.1.0 DOI](https://img.shields.io/badge/DOI%20%28v3.1.0%29-10.5281%2Fzenodo.25677268-6C757D.svg?style=for-the-badge&logo=zenodo)](https://doi.org/10.5281/zenodo.25677268)
@@ -78,6 +79,7 @@ task_categories:
 > - 📑 **Kaggle (PDF Corpus):** **[gsmsb06/indian-legal-knowledge-base-pdf](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf)**
 > - 🐙 **GitHub Mirrors:** **[JSON Repo](https://github.com/GSMS-B/indian-legal-knowledge-base-json)** | **[PDF Repo](https://github.com/GSMS-B/indian-legal-knowledge-base-pdf)**
 > - 🏛️ **Zenodo Archive (DOIs):** **[Latest — 10.5281/zenodo.25677267](https://doi.org/10.5281/zenodo.25677267)** | **[v3.2.0 — 10.5281/zenodo.25705182](https://doi.org/10.5281/zenodo.25705182)** | **[v3.1.0 — 10.5281/zenodo.25677268](https://doi.org/10.5281/zenodo.25677268)**
+> - 🗄️ **Internet Archive Mirror:** **[indian-legal-knowledge-base-json](https://archive.org/details/indian-legal-knowledge-base-json)**
 > - ⚡ **Live Model Context Protocol (MCP) Server:** Connect this corpus directly to Claude, ChatGPT, Cursor, or any agentic system using the **[Indian Legal MCP Server](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)**.
 
 ---
@@ -403,6 +405,7 @@ Curated with dedication by **GSMS-B**.
 [![GitHub](https://img.shields.io/badge/GitHub-GSMS--B-181717.svg?style=for-the-badge&logo=github)](https://github.com/GSMS-B)
 [![Live MCP Server](https://img.shields.io/badge/Model%20Context%20Protocol-Indian%20Legal%20MCP-blue.svg?style=for-the-badge)](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25677267-0A66C2.svg?style=for-the-badge&logo=zenodo)](https://doi.org/10.5281/zenodo.25677267)
+[![Internet Archive](https://img.shields.io/badge/Internet%20Archive-Mirror-262626.svg?style=for-the-badge&logo=internetarchive&logoColor=white)](https://archive.org/details/indian-legal-knowledge-base-json)
 
 *“Empowering democratic access to the laws of India through open, authoritative, and structured AI intelligence.”*
 
