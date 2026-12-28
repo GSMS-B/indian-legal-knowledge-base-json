@@ -359,6 +359,13 @@ print(f"IPC -> BNS mapping records: {len(ipc_to_bns)}")
 
 ---
 
+## 📝 Changelog
+
+- **v3.2.0 (2026-12-28):** Added **48 Central Acts enacted between 2020 and 2026** (**1,907 new sections**) parsed from official India Code PDFs (100.0% blueprint completeness; watermark, header/footer, and footnote removal). Rebuilt `sections.json` with `indent=2` formatting (**14,083 sections**, **150 unique uppercase `act_code`s**, **159 files** in `raw_acts/`).
+- **v3.1.0:** Re-parsed `IPC`, `CRPC`, `IEA`, `MVA` (15 Aug 2026 ed.), and `NIA`; audited/corrected `ipc_to_bns.json` & `bns_to_ipc.json`; removed duplicate `CONSTITUTION_DATASET.json`; added CC BY 4.0 `LICENSE` and `.zenodo.json` (Zenodo archive minted).
+
+---
+
 ## ⚖️ Legal Disclaimer
 
 > **Important Notice:** This dataset is provided strictly for academic research, legal NLP, RAG benchmarks, and informational purposes. While modern enactments and the Constitution of India were sourced from official government gazettes and India Code repositories (and repealed colonial codes `IPC`, `CRPC`, and `IEA` from publicly available consolidated web PDFs), this corpus does **not** constitute formal legal advice. For active litigation, commercial contracts, or compliance filings, always consult licensed advocates and cross-verify with the official Gazette of India (`indiacode.nic.in`).
