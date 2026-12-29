@@ -375,20 +375,25 @@ print(f"IPC -> BNS mapping records: {len(ipc_to_bns)}")
 
 ## 👤 Curator & Citation
 
-Curated with dedication by **GSMS-B**.
+Curated with dedication by **Ganasyam Mani Sankar Bugatha (`GSMS-B`)**.
 
 - **All Versions (Concept DOI — always latest):** `https://doi.org/10.5281/zenodo.25677267`
 - **Current Release (v3.2.0 Version DOI):** `https://doi.org/10.5281/zenodo.25705182`
 - **Previous Release (v3.1.0 Version DOI):** `https://doi.org/10.5281/zenodo.25677268`
 
+**Plain-text citation:**  
+Bugatha, G. M. S. (GSMS-B). (2026). *Indian Legal Knowledge Base: Complete Structured JSON Corpus of 150 Indian Acts and Codes (159 Files, 14,083 Sections)* (Version 3.2.0). Zenodo. https://doi.org/10.5281/zenodo.25705182
+
 ```bibtex
 @dataset{indian_legal_knowledge_base_2026,
-  author       = {GSMS-B},
-  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 102 Indian Acts and Codes (111 Structured Files, 12,176 Sections)},
+  author       = {Bugatha, Ganasyam Mani Sankar},
+  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 150 Indian Acts and Codes (159 Files, 14,083 Sections)},
   year         = {2026},
-  publisher    = {Hugging Face},
-  version      = {3.0.0},
-  url          = {https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
+  publisher    = {Zenodo / Hugging Face},
+  version      = {3.2.0},
+  doi          = {10.5281/zenodo.25705182},
+  url          = {https://doi.org/10.5281/zenodo.25677267},
+  note         = {Maintained independently by GSMS-B. Concept DOI (always latest): 10.5281/zenodo.25677267. Hugging Face: https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
 }
 ```
 
@@ -396,7 +401,7 @@ Curated with dedication by **GSMS-B**.
 
 <div align="center">
 
-## 👨‍💻 Created & Curated by **GSMS-B**
+## 👨‍💻 Created & Curated by **Ganasyam Mani Sankar Bugatha (`GSMS-B`)**
 
 **Built with dedication for Indian Legal AI Researchers, NLP Practitioners, and Legal Scholars Worldwide.**
 
